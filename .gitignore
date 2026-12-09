@@ -1,0 +1,28 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments & local IDE/OS files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Streamlit & CrewAI runtime artifacts
+.streamlit/
+memory_storage/
+.crewai_user.json
+latest_kickoff_task_outputs.db
+
+# Local Excel stores, escalation logs & vector DB data
+data/*.xlsx
+data/*.json
+data/faq_chroma_db/
+data_backup/
